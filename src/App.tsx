@@ -20,11 +20,25 @@ function App() {
   const changeAvatar = (url: string | null) => {
     setUser(prevState => ({...prevState, avatar: url || prevState.avatar}));
   }
+  const changeName = (name: string | null) => {
+    setUser(prevState => ({...prevState, name: name || prevState.name}));
+  }
+  const changeFollowers = (followers: number) => {
+
+  }
+  const changeFollowing = (followings: number) => {
+
+  }
 
   return (
       <div className={'app'}>
         <ShmitterContext value={{
-          user, stats, changeAvatar
+          user,
+          stats,
+          changeAvatar,
+          changeName,
+          changeFollowers,
+          changeFollowing
         }}>
           <Navigation/>
           <Body/>
